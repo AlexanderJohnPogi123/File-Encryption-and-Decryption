@@ -19,10 +19,10 @@ Use environment variables if available
 ------------------------------------
 */
 
-$DB_HOST = $_ENV['DB_HOST'] ?? "localhost";
-$DB_USER = $_ENV['DB_USER'] ?? "app_users"; // NOT root
-$DB_PASS = $_ENV['DB_PASS'] ?? "ITPH@2026";
-$DB_NAME = $_ENV['DB_NAME'] ?? "secure_app";
+$DB_HOST = $_ENV['DB_HOST'] ?? "sql302.infinityfree.com";
+$DB_USER = $_ENV['DB_USER'] ?? "if0_41569981"; // NOT root
+$DB_PASS = $_ENV['DB_PASS'] ?? "nNUEAx839mwclfv";
+$DB_NAME = $_ENV['DB_NAME'] ?? "if0_41569981_XXX";
 
 
 /*
